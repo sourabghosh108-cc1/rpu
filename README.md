@@ -1,4 +1,4 @@
-#RPU: A Relational Processing Unit, Designed, Verified and Measured in Simulation
+# RPU: A Relational Processing Unit, Designed, Verified and Measured in Simulation
 
 ## Abstract
 
